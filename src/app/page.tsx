@@ -190,44 +190,6 @@ export default function CrochetLandingPage() {
           </div>
         </section>
 
-        <section className="bg-gradient-to-b from-background to-secondary py-16 md:py-24">
-          <div className="max-w-6xl mx-auto px-5">
-            <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">6 Motivos para Investir na Coleção Lucre com Charme</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-              {[
-                { icon: <GraduationCap />, title: 'Aprenda mesmo sendo iniciante', description: 'Aulas passo a passo, perfeitas para quem está começando do zero.' },
-                { icon: <PiggyBank />, title: 'Comece com baixo investimento', description: 'Você não precisa de materiais caros para criar peças incríveis e lucrativas.' },
-                { icon: <TrendingUp />, title: 'Peças com alta procura', description: 'Nossas receitas são focadas em produtos que vendem o ano todo.' },
-                { icon: <Percent />, title: 'Margem de lucro de até 300%', description: 'Aprenda a precificar corretamente e a valorizar seu trabalho manual.' },
-                { icon: <Heart />, title: 'Satisfação pessoal e terapia criativa', description: 'Redescubra o prazer de criar com as mãos e alivie o estresse do dia a dia.' },
-                { icon: <BadgeCheck />, title: 'Técnicas validadas por profissionais', description: 'Métodos testados que garantem peças com acabamento profissional.' },
-              ].map((item, index) => (
-                <Card key={index} className="text-center shadow-lg hover:shadow-xl transition-shadow bg-card">
-                  <CardHeader>
-                    <div className="mx-auto bg-primary/10 p-4 rounded-full w-fit mb-4">
-                      {React.cloneElement(item.icon, { className: 'w-8 h-8 text-primary icon-metallic animate-float' })}
-                    </div>
-                    <CardTitle className="font-headline font-bold">{item.title}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <p>{item.description}</p>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-            <div className="mt-12 flex justify-center">
-              <a href={checkoutUrl}>
-                <Button
-                  size="lg"
-                  className="bg-green-600 hover:bg-green-700 text-white font-bold text-lg h-auto py-4 px-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 whitespace-normal"
-                >
-                  QUERO APRENDER
-                </Button>
-              </a>
-            </div>
-          </div>
-        </section>
-
         <section className="bg-gradient-to-b from-secondary to-background py-16 md:py-24">
           <div className="max-w-6xl mx-auto px-5 text-center">
             <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">O que você vai aprender</h2>
@@ -296,6 +258,44 @@ export default function CrochetLandingPage() {
                     QUERO OS BÔNUS
                   </Button>
                 </a>
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-gradient-to-b from-background to-secondary py-16 md:py-24">
+          <div className="max-w-6xl mx-auto px-5">
+            <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">6 Motivos para Investir na Coleção Lucre com Charme</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+              {[
+                { icon: <GraduationCap />, title: 'Aprenda mesmo sendo iniciante', description: 'Aulas passo a passo, perfeitas para quem está começando do zero.' },
+                { icon: <PiggyBank />, title: 'Comece com baixo investimento', description: 'Você não precisa de materiais caros para criar peças incríveis e lucrativas.' },
+                { icon: <TrendingUp />, title: 'Peças com alta procura', description: 'Nossas receitas são focadas em produtos que vendem o ano todo.' },
+                { icon: <Percent />, title: 'Margem de lucro de até 300%', description: 'Aprenda a precificar corretamente e a valorizar seu trabalho manual.' },
+                { icon: <Heart />, title: 'Satisfação pessoal e terapia criativa', description: 'Redescubra o prazer de criar com as mãos e alivie o estresse do dia a dia.' },
+                { icon: <BadgeCheck />, title: 'Técnicas validadas por profissionais', description: 'Métodos testados que garantem peças com acabamento profissional.' },
+              ].map((item, index) => (
+                <Card key={index} className="text-center shadow-lg hover:shadow-xl transition-shadow bg-card">
+                  <CardHeader>
+                    <div className="mx-auto bg-primary/10 p-4 rounded-full w-fit mb-4">
+                      {React.cloneElement(item.icon, { className: 'w-8 h-8 text-primary icon-metallic animate-float' })}
+                    </div>
+                    <CardTitle className="font-headline font-bold">{item.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p>{item.description}</p>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+            <div className="mt-12 flex justify-center">
+              <a href={checkoutUrl}>
+                <Button
+                  size="lg"
+                  className="bg-green-600 hover:bg-green-700 text-white font-bold text-lg h-auto py-4 px-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 whitespace-normal"
+                >
+                  QUERO APRENDER
+                </Button>
+              </a>
             </div>
           </div>
         </section>
