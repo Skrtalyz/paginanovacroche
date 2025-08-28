@@ -45,6 +45,7 @@ import { Badge } from '@/components/ui/badge';
 import CustomVideoPlayer from '@/components/custom-video-player';
 import { cn } from '@/lib/utils';
 import CurrentDate from '@/components/current-date';
+import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 
 const testimonials = [
   {
@@ -399,6 +400,26 @@ export default function CrochetLandingPage() {
           </div>
         </section>
 
+        <section className="py-16 md:py-24 bg-secondary">
+          <div className="max-w-6xl mx-auto px-5 text-center">
+            <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">O que nossas alunas dizem</h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {testimonials.map((testimonial, index) => (
+                <Card key={index} className="bg-card shadow-lg rounded-lg">
+                  <CardContent className="p-6 flex flex-col items-center text-center">
+                    <Avatar className="w-20 h-20 mb-4">
+                      <AvatarImage src={testimonial.avatar} alt={testimonial.name} data-ai-hint={testimonial['data-ai-hint']} />
+                      <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
+                    </Avatar>
+                    <p className="text-lg font-semibold italic mb-4">"{testimonial.quote}"</p>
+                    <p className="font-bold text-primary">{testimonial.name}</p>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </section>
+
         <section className="py-16 md:py-24 bg-secondary overflow-hidden">
           <div className="max-w-full mx-auto">
             <div className="relative flex overflow-x-hidden group">
@@ -423,8 +444,9 @@ export default function CrochetLandingPage() {
         </section>
 
         <section id="oferta" className="py-16 md:py-24 bg-gradient-to-b from-secondary to-background">
-          <div className="max-w-2xl mx-auto px-5 text-center">
-            <div className="bg-primary text-primary-foreground p-8 md:p-12 rounded-2xl shadow-2xl">
+        <div className="max-w-2xl mx-auto px-5 text-center relative">
+          <div className="absolute -inset-2 bg-gradient-to-r from-primary to-accent rounded-xl blur-lg opacity-75 animate-pulse"></div>
+          <div className="relative bg-primary/80 backdrop-blur-sm text-primary-foreground p-8 md:p-12 rounded-2xl shadow-2xl border border-primary/50">
               <h2 className="text-2xl md:text-3xl font-bold mb-4 flex items-center justify-center gap-4">
                 <AnimatedGiftIcon />
                 <span>Oferta especial de hoje inclui um módulo extra de <strong>Amigurumi</strong>!</span>
@@ -467,3 +489,5 @@ export default function CrochetLandingPage() {
     </div>
   );
 }
+
+    
