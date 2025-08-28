@@ -190,7 +190,7 @@ export default function CrochetLandingPage() {
           </div>
         </section>
 
-        <section className="bg-gradient-to-b from-secondary to-background py-16 md:py-24">
+        <section className="bg-gradient-to-b from-background to-secondary py-16 md:py-24">
           <div className="max-w-6xl mx-auto px-5 text-center">
             <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">O que você vai aprender</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -262,7 +262,7 @@ export default function CrochetLandingPage() {
           </div>
         </section>
 
-        <section className="bg-gradient-to-b from-background to-secondary py-16 md:py-24">
+        <section className="bg-gradient-to-b from-secondary to-background py-16 md:py-24">
           <div className="max-w-6xl mx-auto px-5">
             <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">6 Motivos para Investir na Coleção Lucre com Charme</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -440,3 +440,5 @@ export default function CrochetLandingPage() {
     </div>
   );
 }
+
+    
