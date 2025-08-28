@@ -159,7 +159,7 @@ export default function CrochetLandingPage() {
 
         <section className="bg-gradient-to-b from-secondary to-background py-16 md:py-24">
           <div className="max-w-6xl mx-auto px-5">
-            <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">O que você vai conquistar:</h2>
+            <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">O que você vai <span className="text-yellow-400">conquistar:</span></h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-center">
               {[
                 { emoji: '💰', text: 'Lucro de até R$3.000/mês com peças rápidas de crochê' },
