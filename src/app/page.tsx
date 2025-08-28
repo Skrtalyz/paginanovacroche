@@ -189,7 +189,7 @@ export default function CrochetLandingPage() {
 
         <section className="py-16 md:py-24 bg-gradient-to-b from-secondary to-background">
           <div className="max-w-6xl mx-auto px-5">
-            <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">O que você vai conquistar com a Coleção Lucre com Charme</h2>
+            <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">O que você vai conquistar:</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-center">
               {[
                 { emoji: '💰', text: 'Lucro de até R$3.000/mês com peças rápidas de crochê' },
@@ -434,7 +434,7 @@ export default function CrochetLandingPage() {
           </div>
         </section>
 
-        <section className="py-16 md:py-24 bg-gradient-to-b from-background to-secondary">
+        <section className="py-16 md:py-24 bg-gradient-to-b from-secondary to-background">
           <div className="max-w-3xl mx-auto px-5 text-center">
             <div className="mx-auto bg-primary/10 p-4 rounded-full w-fit mb-6">
                 <BadgeCheck className="w-12 h-12 text-pink-300 icon-metallic animate-shake" />
