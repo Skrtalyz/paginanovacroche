@@ -138,12 +138,12 @@ export default function CrochetLandingPage() {
       </header>
 
       <main>
-        <section className="py-16 md:py-24 bg-gradient-to-b from-background to-secondary">
+        <section className="bg-gradient-to-b from-background to-secondary py-16 md:py-24">
           <div className="max-w-6xl mx-auto px-5">
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div className="md:hidden mb-8 max-w-sm mx-auto">
                 <Image
-                  src="https://i.postimg.cc/WzgYf675/Design-sem-nome-1.png"
+                  src="https://i.postimg.cc/X7Zm08Q9/Whisk-d10caa51d2-1.jpg"
                   alt="Mulher sorrindo com artesanato de crochê"
                   width={600}
                   height={800}
@@ -175,7 +175,7 @@ export default function CrochetLandingPage() {
               </div>
               <div className="hidden md:block">
                 <Image
-                  src="https://i.postimg.cc/WzgYf675/Design-sem-nome-1.png"
+                  src="https://i.postimg.cc/X7Zm08Q9/Whisk-d10caa51d2-1.jpg"
                   alt="Mulher sorrindo com artesanato de crochê"
                   width={600}
                   height={800}
@@ -187,7 +187,7 @@ export default function CrochetLandingPage() {
           </div>
         </section>
 
-        <section className="py-16 md:py-24 bg-gradient-to-b from-secondary to-background">
+        <section className="bg-gradient-to-b from-secondary to-background py-16 md:py-24">
           <div className="max-w-6xl mx-auto px-5">
             <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">O que você vai conquistar:</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-center">
@@ -218,7 +218,7 @@ export default function CrochetLandingPage() {
           </div>
         </section>
 
-        <section className="py-16 md:py-24 bg-gradient-to-b from-background to-secondary">
+        <section className="bg-gradient-to-b from-background to-secondary py-16 md:py-24">
           <div className="max-w-6xl mx-auto px-5">
             <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">6 Motivos para Investir na Coleção Lucre com Charme</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -256,7 +256,7 @@ export default function CrochetLandingPage() {
           </div>
         </section>
 
-        <section className="py-16 md:py-24 bg-gradient-to-b from-secondary to-background">
+        <section className="bg-gradient-to-b from-secondary to-background py-16 md:py-24">
           <div className="max-w-6xl mx-auto px-5 text-center">
             <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">O que você vai aprender</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -373,7 +373,7 @@ export default function CrochetLandingPage() {
           </div>
         </section>
 
-        <section className="py-16 md:py-24 bg-gradient-to-b from-background to-secondary">
+        <section className="bg-gradient-to-b from-background to-secondary py-16 md:py-24">
           <div className="max-w-6xl mx-auto px-5 text-center">
             <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">Veja o que minhas alunas estão dizendo sobre:</h2>
             <div className="max-w-2xl mx-auto">
@@ -428,13 +428,18 @@ export default function CrochetLandingPage() {
               <p className="text-6xl md:text-7xl font-bold text-yellow-400 drop-shadow-lg">R$12,90</p>
               <p className="text-xl mt-2 font-semibold">Pagamento único, acesso vitalício</p>
             </div>
-            <CTAButton href={checkoutUrl} className="bg-green-600 hover:bg-green-700 text-white font-bold">
-              QUERO COMEÇAR AGORA
-            </CTAButton>
+            <a href={checkoutUrl}>
+              <Button
+                size="lg"
+                className="w-full max-w-md mx-auto h-auto py-4 px-6 text-lg md:text-xl font-bold bg-green-600 hover:bg-green-700 text-white shadow-lg transform hover:scale-105 transition-transform duration-300 whitespace-normal"
+              >
+                QUERO COMEÇAR AGORA
+              </Button>
+            </a>
           </div>
         </section>
 
-        <section className="py-16 md:py-24 bg-gradient-to-b from-secondary to-background">
+        <section className="py-16 md:py-24 bg-gradient-to-b from-primary to-background">
           <div className="max-w-3xl mx-auto px-5 text-center">
             <div className="mx-auto bg-primary/10 p-4 rounded-full w-fit mb-6">
                 <BadgeCheck className="w-12 h-12 text-pink-300 icon-metallic animate-shake" />
@@ -455,3 +460,5 @@ export default function CrochetLandingPage() {
     </div>
   );
 }
+
+    
