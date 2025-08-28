@@ -159,7 +159,7 @@ export default function CrochetLandingPage() {
 
         <section className="bg-gradient-to-b from-secondary to-background py-16 md:py-24">
           <div className="max-w-6xl mx-auto px-5">
-            <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">O que você vai <span className="text-yellow-400">conquistar:</span></h2>
+            <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">O que você vai <span className="text-yellow-500">conquistar:</span></h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-center">
               {[
                 { emoji: '💰', text: 'Lucro de até R$3.000/mês com peças rápidas de crochê' },
@@ -393,9 +393,9 @@ export default function CrochetLandingPage() {
         </section>
 
         <section id="oferta" className="py-16 md:py-24 bg-gradient-to-b from-secondary to-background">
-        <div className="max-w-2xl mx-auto px-5 text-center relative">
-          <div className="absolute -inset-2 bg-gradient-to-r from-primary to-accent rounded-xl blur-lg opacity-75 animate-pulse"></div>
-          <div className="relative bg-primary/80 backdrop-blur-sm text-primary-foreground p-8 md:p-12 rounded-2xl shadow-2xl border border-primary/50">
+          <div className="max-w-2xl mx-auto px-5 text-center relative">
+            <div className="absolute -inset-2 bg-gradient-to-r from-primary to-accent rounded-xl blur-lg opacity-75 animate-pulse"></div>
+            <div className="relative bg-primary/80 backdrop-blur-sm text-primary-foreground p-8 md:p-12 rounded-2xl shadow-2xl border border-primary/50">
               <h2 className="text-2xl md:text-3xl font-bold mb-4 flex items-center justify-center gap-4">
                 <AnimatedGiftIcon />
                 <span>Oferta especial de hoje inclui um módulo extra de <strong>Amigurumi</strong>!</span>
