@@ -139,7 +139,7 @@ export default function CrochetLandingPage() {
                 <h1 className="text-4xl md:text-5xl font-headline font-black uppercase leading-tight mb-4 text-foreground">
                   Transforme crochê em até <span className="text-primary">R$3.000 por mês</span> com peças charmosas e rápidas de fazer!
                 </h1>
-                <p className="text-lg text-muted-foreground mb-8">
+                <p className="text-lg text-foreground mb-8">
                   Receba uma coleção completa com as peças mais vendidas, explicadas em vídeo-aulas curtas e passo a passo, criadas para quem é totalmente iniciante.
                 </p>
                 <div className="flex justify-center md:justify-start">
@@ -308,7 +308,7 @@ export default function CrochetLandingPage() {
           </div>
         </section>
 
-        <section className="py-16 md:py-24 bg-gradient-to-b from-orange-500 to-red-600 text-white">
+        <section className="py-16 md:py-24 bg-orange-500 text-white">
           <div className="max-w-6xl mx-auto px-5 text-center">
             <div className="max-w-3xl mx-auto bg-white/10 border-2 border-dashed border-white/50 p-6 rounded-2xl relative">
               <div className="absolute -top-3 -left-3 text-2xl animate-pulse">⚠️</div>
@@ -448,5 +448,3 @@ export default function CrochetLandingPage() {
     </div>
   );
 }
-
-    
