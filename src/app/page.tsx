@@ -352,9 +352,14 @@ export default function CrochetLandingPage() {
               </div>
             </div>
             <div className="mt-8">
-              <CTAButton href={checkoutUrl} className="bg-green-600 hover:bg-green-700 text-white font-bold">
-                SIM! QUERO A COLEÇÃO LUCRE COM CHARME
-              </CTAButton>
+              <a href={checkoutUrl}>
+                <Button
+                  size="lg"
+                  className="bg-green-600 hover:bg-green-700 text-white font-bold text-lg h-auto py-4 px-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 whitespace-normal"
+                >
+                 SIM! QUERO A COLEÇÃO LUCRE COM CHARME
+                </Button>
+              </a>
             </div>
             <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-3xl mx-auto text-white/80">
                 <div className="flex flex-col items-center gap-2">
@@ -417,29 +422,31 @@ export default function CrochetLandingPage() {
           </div>
         </section>
 
-        <section id="oferta" className="py-16 md:py-24 bg-primary text-primary-foreground">
-          <div className="max-w-6xl mx-auto px-5 text-center">
-             <h2 className="text-2xl md:text-3xl font-bold mb-4 flex items-center justify-center gap-4">
-              <AnimatedGiftIcon />
-              <span>Oferta especial de hoje inclui um módulo extra de <strong>Amigurumi</strong>!</span>
-            </h2>
-            <div className="my-8">
-              <p className="text-2xl line-through opacity-70">De R$20</p>
-              <p className="text-6xl md:text-7xl font-bold text-yellow-400 drop-shadow-lg">R$12,90</p>
-              <p className="text-xl mt-2 font-semibold">Pagamento único, acesso vitalício</p>
+        <section id="oferta" className="py-16 md:py-24 bg-gradient-to-b from-secondary to-background">
+          <div className="max-w-2xl mx-auto px-5 text-center">
+            <div className="bg-primary text-primary-foreground p-8 md:p-12 rounded-2xl shadow-2xl">
+              <h2 className="text-2xl md:text-3xl font-bold mb-4 flex items-center justify-center gap-4">
+                <AnimatedGiftIcon />
+                <span>Oferta especial de hoje inclui um módulo extra de <strong>Amigurumi</strong>!</span>
+              </h2>
+              <div className="my-8">
+                <p className="text-2xl line-through opacity-70">De R$20</p>
+                <p className="text-6xl md:text-7xl font-bold text-yellow-400 drop-shadow-lg">R$12,90</p>
+                <p className="text-xl mt-2 font-semibold">Pagamento único, acesso vitalício</p>
+              </div>
+              <a href={checkoutUrl}>
+                <Button
+                  size="lg"
+                  className="w-full max-w-md mx-auto h-auto py-4 px-6 text-lg md:text-xl font-bold bg-green-600 hover:bg-green-700 text-white shadow-lg transform hover:scale-105 transition-transform duration-300 whitespace-normal"
+                >
+                  QUERO COMEÇAR AGORA
+                </Button>
+              </a>
             </div>
-            <a href={checkoutUrl}>
-              <Button
-                size="lg"
-                className="w-full max-w-md mx-auto h-auto py-4 px-6 text-lg md:text-xl font-bold bg-green-600 hover:bg-green-700 text-white shadow-lg transform hover:scale-105 transition-transform duration-300 whitespace-normal"
-              >
-                QUERO COMEÇAR AGORA
-              </Button>
-            </a>
           </div>
         </section>
 
-        <section className="py-16 md:py-24 bg-gradient-to-b from-primary to-background">
+        <section className="py-16 md:py-24 bg-gradient-to-b from-background to-secondary">
           <div className="max-w-3xl mx-auto px-5 text-center">
             <div className="mx-auto bg-primary/10 p-4 rounded-full w-fit mb-6">
                 <BadgeCheck className="w-12 h-12 text-pink-300 icon-metallic animate-shake" />
@@ -451,7 +458,7 @@ export default function CrochetLandingPage() {
         </section>
       </main>
 
-      <footer className="py-8 bg-background text-center">
+      <footer className="py-8 bg-secondary text-center">
         <div className="max-w-6xl mx-auto px-5">
           <p className="font-bold font-headline text-lg">Coleção Lucre com Charme – Transforme seu hobby em renda</p>
           <p className="text-sm mt-2">&copy; 2025 Coleção Lucre com Charme. Todos os direitos reservados.</p>
@@ -460,5 +467,3 @@ export default function CrochetLandingPage() {
     </div>
   );
 }
-
-    
