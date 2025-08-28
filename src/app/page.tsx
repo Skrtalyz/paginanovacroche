@@ -47,27 +47,6 @@ import { cn } from '@/lib/utils';
 import CurrentDate from '@/components/current-date';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 
-const testimonials = [
-  {
-    name: 'Juliana S.',
-    quote: 'R$850 no primeiro mês! Técnicas incríveis.',
-    avatar: 'https://placehold.co/80x80.png',
-    "data-ai-hint": 'woman portrait'
-  },
-  {
-    name: 'Ivone P.',
-    quote: 'R$3.200 em dezembro! Recorde!',
-    avatar: 'https://placehold.co/80x80.png',
-    "data-ai-hint": 'woman portrait'
-  },
-  {
-    name: 'Maria Santos',
-    quote: 'Consegui R$1.200 no primeiro mês!',
-    avatar: 'https://placehold.co/80x80.png',
-    "data-ai-hint": 'woman portrait'
-  },
-];
-
 const studentComments = [
     { name: 'Carla M.', quote: 'Primeiro sousplat em 45min! Já vendi 3 por R$25 cada.' },
     { name: 'Fernanda C.', quote: '15 peças vendidas rapidinho no Instagram!' },
@@ -396,26 +375,6 @@ export default function CrochetLandingPage() {
                     QUERO SER A PRÓXIMA
                   </Button>
                 </a>
-            </div>
-          </div>
-        </section>
-
-        <section className="py-16 md:py-24 bg-secondary">
-          <div className="max-w-6xl mx-auto px-5 text-center">
-            <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">O que nossas alunas dizem</h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {testimonials.map((testimonial, index) => (
-                <Card key={index} className="bg-card shadow-lg rounded-lg">
-                  <CardContent className="p-6 flex flex-col items-center text-center">
-                    <Avatar className="w-20 h-20 mb-4">
-                      <AvatarImage src={testimonial.avatar} alt={testimonial.name} data-ai-hint={testimonial['data-ai-hint']} />
-                      <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
-                    </Avatar>
-                    <p className="text-lg font-semibold italic mb-4">"{testimonial.quote}"</p>
-                    <p className="font-bold text-primary">{testimonial.name}</p>
-                  </CardContent>
-                </Card>
-              ))}
             </div>
           </div>
         </section>
