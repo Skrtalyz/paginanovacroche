@@ -160,7 +160,7 @@ export default function CrochetLandingPage() {
         <section className="bg-gradient-to-b from-secondary to-background py-16 md:py-24">
           <div className="max-w-6xl mx-auto px-5">
             <h2 className="text-3xl md:text-4xl font-headline font-black text-center mb-12">O que você vai <span className="text-yellow-500">conquistar:</span></h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-center">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {[
                 { emoji: '💰', text: 'Lucro de até R$3.000/mês com peças rápidas de crochê' },
                 { emoji: '🏠', text: 'Prontas em menos de 1 hora, sem sair de casa ou pegar peso' },
@@ -169,10 +169,12 @@ export default function CrochetLandingPage() {
                 { emoji: '💬', text: 'Suporte exclusivo para tirar dúvidas' },
                 { emoji: '🎁', text: 'Bônus: 10 ideias para embalar e vender mais' },
               ].map((item, index) => (
-                <div key={index} className="flex flex-col items-center gap-4">
-                  <span className="text-4xl">{item.emoji}</span>
-                  <p className="text-lg font-medium">{item.text}</p>
-                </div>
+                <Card key={index} className="text-center shadow-lg hover:shadow-xl transition-shadow bg-card">
+                  <CardContent className="p-6 flex flex-col items-center gap-4">
+                    <span className="text-4xl">{item.emoji}</span>
+                    <p className="text-lg font-medium">{item.text}</p>
+                  </CardContent>
+                </Card>
               ))}
             </div>
             <div className="mt-12 flex justify-center">
