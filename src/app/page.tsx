@@ -133,7 +133,7 @@ export default function CrochetLandingPage() {
                   Receba uma coleção completa com as peças mais vendidas, explicadas em vídeo-aulas curtas e passo a passo, criadas para quem é totalmente iniciante.
                 </p>
                 <div className="flex justify-center md:justify-start">
-                  <a href={checkoutUrl}>
+                  <a href="#oferta">
                     <Button
                       size="lg"
                       className="bg-green-600 hover:bg-green-700 text-white font-bold text-lg h-auto py-4 px-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 whitespace-normal"
@@ -178,7 +178,7 @@ export default function CrochetLandingPage() {
               ))}
             </div>
             <div className="mt-12 flex justify-center">
-               <a href={checkoutUrl}>
+               <a href="#oferta">
                   <Button
                     size="lg"
                     className="bg-green-600 hover:bg-green-700 text-white font-bold text-lg h-auto py-4 px-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 whitespace-normal"
@@ -250,7 +250,7 @@ export default function CrochetLandingPage() {
 
             </div>
              <div className="mt-12 flex justify-center">
-               <a href={checkoutUrl}>
+               <a href="#oferta">
                   <Button
                     size="lg"
                     className="bg-green-600 hover:bg-green-700 text-white font-bold text-lg h-auto py-4 px-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 whitespace-normal"
@@ -288,7 +288,7 @@ export default function CrochetLandingPage() {
               ))}
             </div>
             <div className="mt-12 flex justify-center">
-              <a href={checkoutUrl}>
+              <a href="#oferta">
                 <Button
                   size="lg"
                   className="bg-green-600 hover:bg-green-700 text-white font-bold text-lg h-auto py-4 px-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 whitespace-normal"
@@ -324,7 +324,7 @@ export default function CrochetLandingPage() {
               </div>
             </div>
             <div className="mt-8">
-              <a href={checkoutUrl}>
+              <a href="#oferta">
                 <Button
                   size="lg"
                   className="bg-green-600 hover:bg-green-700 text-white font-bold text-lg h-auto py-4 px-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 whitespace-normal"
@@ -359,7 +359,7 @@ export default function CrochetLandingPage() {
               </div>
             </div>
             <div className="mt-12 flex justify-center">
-               <a href={checkoutUrl}>
+               <a href="#oferta">
                   <Button
                     size="lg"
                     className="bg-green-600 hover:bg-green-700 text-white font-bold text-lg h-auto py-4 px-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 whitespace-normal"
@@ -440,5 +440,7 @@ export default function CrochetLandingPage() {
     </div>
   );
 }
+
+    
 
     
